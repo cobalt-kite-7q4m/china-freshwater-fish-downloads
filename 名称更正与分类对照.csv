@@ -17,7 +17,7 @@
 39卡/02_桂林地图,桂林地图,翘嘴,F_chineseculter,翘嘴鲌（Culter alburnus）,鲤科,别名统一,
 39卡/02_桂林地图,桂林地图,马口鱼,F_chinesehooksnoutcarp,马口鱼（Opsariichthys bidens）,鲤科,一致,
 39卡/02_桂林地图,桂林地图,斑鳜,F_chinesespottedbass,斑鳜（Siniperca scherzeri）,鳜科,一致,FC 长江“leopard_mandarin_fish”卡面机翻，按斑鳜/豹纹鳜类记录，待核。
-39卡/02_桂林地图,桂林地图,大鲶鱼,F_flatheadcatfish,大鲶鱼（Pylodictis olivaris（按英文名，待核））,北美鲶科,待核,游戏桂林卡中文写作「大鲶鱼」；Flathead Catfish 通常指北美平头鲶，与桂林产地不符，需查游戏配置
+39卡/02_桂林地图,桂林地图,大鲶鱼,F_flatheadcatfish,大鲶鱼（Pylodictis olivaris，按英文名待核）,北美鲶科,待核,游戏桂林卡中文写作「大鲶鱼」；Flathead Catfish 通常指北美平头鲶，与桂林产地不符，需查游戏配置
 39卡/02_桂林地图,桂林地图,草鱼,F_grasscarp,草鱼（Ctenopharyngodon idella）,鲤科,一致,
 39卡/02_桂林地图,桂林地图,白条,F_sharpbelly,䱗（Hemiculter leucisculus）,鲤科,别名统一,游戏里的体长数值明显放大，仅作游戏设定记录。
 39卡/02_桂林地图,桂林地图,军鱼,F_spinibarbushollandi,军鱼（Spinibarbus hollandi）,鲤科,一致,
@@ -28,7 +28,7 @@
 39卡/03_中国经典鱼_旧版卡,中国经典鱼,中国大口鲶,F_chineselargemouthcatfish,大口鲶（Silurus meridionalis）,鲶科,更正,
 39卡/03_中国经典鱼_旧版卡,中国经典鱼,中国匙吻鲟,F_chinesepaddlefish,白鲟（Psephurus gladius）,匙吻鲟科,更正,官方中文卡名混乱（中国P鱼/中国剑/白鲟），物种均为白鲟；勿与美国匙吻鲟混淆。
 39卡/03_中国经典鱼_旧版卡,中国经典鱼,鳜鱼,F_chineseperch,鳜（Siniperca chuatsi）,鳜科,更正,
-39卡/03_中国经典鱼_旧版卡,中国经典鱼,锦鲤,F_koifish,锦鲤（Cyprinus carpio var. koi（观赏变种））,鲤科,补充分类,锦鲤是鲤的观赏变种，不另计物种
+39卡/03_中国经典鱼_旧版卡,中国经典鱼,锦鲤,F_koifish,锦鲤（Cyprinus carpio var. koi，观赏变种）,鲤科,补充分类,锦鲤是鲤的观赏变种，不另计物种
 39卡/03_中国经典鱼_旧版卡,中国经典鱼,裸鲤,F_nakedcarp,裸鲤（Gymnocypris przewalskii）,鲤科,一致,游戏只给了旧版卡，没有官方渔场与稀有度；版本身份按“裸鲤/湟鱼”记录。
 39卡/03_中国经典鱼_旧版卡,中国经典鱼,武昌鱼,F_wuchangbream,团头鲂（Megalobrama amblycephala）,鲤科,别名统一,
 39卡/03_中国经典鱼_旧版卡,中国经典鱼,黄河鲟,F_yellowriversturgeon,黄河鲟（学名待核）,鲟科,待核,旧版卡「黄河鲟」；新版官方渔场未见投放，现实中也无以此为正名的独立物种
@@ -36,7 +36,7 @@
 39卡/04_附录_相关鱼种,附录,阿穆尔鲶,F_amurcatfish,黑龙江鲶（Silurus asotus）,鲶科,别名统一,FishingTravel 资料卡把它单列；分类学上常归入鲶 Silurus asotus。
 39卡/04_附录_相关鱼种,附录,黑斑狗鱼,F_amurpike,黑斑狗鱼（Esox reichertii）,狗鱼科,一致,
 39卡/04_附录_相关鱼种,附录,鳜鱼,F_chinesebass,花鲈（Lateolabrax maculatus）,花鲈科,更正,FishingTravel 附录卡中文写作“鳜鱼”，但资源键 chinesebass 与英文名指向花鲈；本清单按花鲈记录并标注冲突。
-39卡/04_附录_相关鱼种,附录,香港石斑鱼,F_hongkonggrouper,香港石斑鱼（Epinephelus akaara（按英文名））,鮨科（石斑鱼亚科）,按英文名补充,Hong Kong Grouper 通常指赤点石斑鱼
+39卡/04_附录_相关鱼种,附录,香港石斑鱼,F_hongkonggrouper,香港石斑鱼（Epinephelus akaara，按英文名）,鮨科（石斑鱼亚科）,按英文名补充,Hong Kong Grouper 通常指赤点石斑鱼
 39卡/04_附录_相关鱼种,附录,达氏鳇,F_kalugasturgeon,达氏鳇（Huso dauricus）,鲟科,一致,
 Fishing Clash,长江/黄河,白罴鲢鱼（机翻）,gigantic_silver_carp,鲢（Hypophthalmichthys molitrix）,鲤科,更正,英文 Silver Carp 即鲢；同图另有鳙，图标为小头、银白、腹棱明显
 Fishing Clash,长江/黄河,棘刺鮈（机翻）,thorny_gudgeon,刺鮈（Acanthogobio guentheri）,鲤科,更正,英文 Thorny Gudgeon 对应刺鮈属，模式产地西宁，黄河水系
