@@ -5,6 +5,7 @@
 - **只想认鱼** → 打开[潇水一图流](潇水鱼类图鉴.md)或[长江一图流](长江鱼类图鉴.md)。页面下方有中文鱼名，按 **Ctrl+F** 搜鱼名、别名或称号。
 - **要做渔场场景** → 在下表同一行下载地图和鱼包。只要鱼模型就下鱼包。鱼包解压后，在 Blender 里选 **文件 → 导入 → glTF 2.0**。
 - **记得鱼名但没看到模型** → 看图鉴的「待补」部分。条目注明缺件时，现有 ZIP 里没有这个模型。
+- **想按稀有度挑单条鱼** → 下载[中国鱼种资源包 39 卡](中国鱼种资源包39卡.md)，一张卡一条鱼，含立绘、GLB 和资料。
 
 ## 按地图下载
 
@@ -27,3 +28,11 @@
 ## 长江鱼和称号
 
 [长江图鉴](长江鱼类图鉴.md)提供现有本土鱼和引入鱼的普通模型、分布与缺件清单。称号另下 [15 个本土鱼称号（42.3 MiB）](https://github.com/cobalt-kite-7q4m/china-freshwater-fish-downloads/releases/download/yangtze-fish-atlas-ordinary-2026-12-11/yangtze-variants.zip)。
+
+## 中国鱼种资源包 · 39 卡
+
+长江 12 条、桂林 12 条、旧版中国经典鱼 10 条、附录相关鱼种 5 条的独立卡片包，共 37 个唯一模型，另附 1 条带动画的鲤鱼。
+
+[![中国鱼种资源包 39 卡一图流](cn-fish-39-pack.jpg)](中国鱼种资源包39卡.md)
+
+[下载 39 卡资源包（58.1 MiB）](https://github.com/cobalt-kite-7q4m/china-freshwater-fish-downloads/releases/download/cn-fish-pack-39-2026-12-11/cn-fish-39-cards.zip) · [查看每张卡的内容与准确性说明](中国鱼种资源包39卡.md)
