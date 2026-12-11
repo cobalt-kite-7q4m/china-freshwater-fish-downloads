@@ -13,9 +13,22 @@
 ## 包里有什么
 
 - `GLB/`：`<英文名>_model.glb` 是基础模型，`_variant1_model.glb` / `_variant2_model.glb` 是同种鱼的不同外观。
+- 每个 GLB 都带游戏动作，实测 6–7 段（不同鱼种略有差异）。
 - `图标/`：游戏内已导出的该鱼大图标，部分鱼种没有图标。
 - `鱼类清单.csv`：英文名、中文名（机翻）、类别、稀有度、prefab 和三种模型是否存在。
 - `说明.md`：命名规则和导入方法。
+
+## 名称更正
+
+游戏配置里的中文名是机器翻译，已统一标「（机翻）」；其中 3 条已核实到物种并给出更正名，完整对照见[名称更正与分类对照.csv](https://github.com/cobalt-kite-7q4m/china-freshwater-fish-downloads/blob/main/%E5%90%8D%E7%A7%B0%E6%9B%B4%E6%AD%A3%E4%B8%8E%E5%88%86%E7%B1%BB%E5%AF%B9%E7%85%A7.csv)：
+
+| 游戏机翻名 | 更正名 | 学名 | 科 |
+| --- | --- | --- | --- |
+| 白罴鲢鱼 | 鲢 | Hypophthalmichthys molitrix | 鲤科 |
+| 棘刺鮈 | 刺鮈 | Acanthogobio guentheri | 鲤科 |
+| 巨石鳅 | 似鲇高原鳅 | Triplophysa siluroides | 鳅科 |
+
+其余鱼种只保留英文名 + 机翻名，未冒充正式中文名。
 
 ## 准确性说明
 
