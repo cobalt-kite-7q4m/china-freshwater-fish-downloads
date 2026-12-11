@@ -1,21 +1,29 @@
 # 中国淡水鱼与渔场地图
 
-## 潇水 A64 · 湖南永州
+## 先按你想做的事找
 
-游戏配置中的 15 条普通鱼已逐项整理。现有 **9 个普通鱼模型**，含 7 个本土普通鱼模型。翘嘴、岩原鲤、土鲶鱼等缺件可在清单里按鱼名查找。
+- **只想认鱼** → 打开[潇水一图流](潇水鱼类图鉴.md)或[长江一图流](长江鱼类图鉴.md)。页面下方有中文鱼名，按 **Ctrl+F** 搜鱼名、别名或称号。
+- **要做渔场场景** → 在下表同一行下载地图和鱼包。只要鱼模型就下鱼包。鱼包解压后，在 Blender 里选 **文件 → 导入 → glTF 2.0**。
+- **记得鱼名但没看到模型** → 看图鉴的「待补」部分。条目注明缺件时，现有 ZIP 里没有这个模型。
 
-[潇水一图流与完整鱼种清单](潇水鱼类图鉴.md) · [潇水地图 ZIP](https://github.com/cobalt-kite-7q4m/china-freshwater-fish-downloads/releases/download/china-rivers-priority-2026-12-11/map-xiaoshui-a64.zip) · [潇水本土普通鱼 ZIP](https://github.com/cobalt-kite-7q4m/china-freshwater-fish-downloads/releases/download/xiaoshui-a64-fish-2026-12-11/xiaoshui-native-fish.zip)
+## 按地图下载
+
+| 想做的场景 | 地图 ZIP | 鱼模型 ZIP |
+| --- | --- | --- |
+| **潇水 A64** · 湖南永州 | [潇水地图（17.1 MiB）](https://github.com/cobalt-kite-7q4m/china-freshwater-fish-downloads/releases/download/china-rivers-priority-2026-12-11/map-xiaoshui-a64.zip) | [7 个本土模型（18.3 MiB）](https://github.com/cobalt-kite-7q4m/china-freshwater-fish-downloads/releases/download/xiaoshui-a64-fish-2026-12-11/xiaoshui-native-fish.zip) · [罗非鱼与豹纹下口鲇 2 个模型（6.5 MiB）](https://github.com/cobalt-kite-7q4m/china-freshwater-fish-downloads/releases/download/xiaoshui-a64-fish-2026-12-11/xiaoshui-introduced-and-aquarium-fish.zip) |
+| **洪湖 A26** · 长江中游浅水湖 | [洪湖地图（9.8 MiB）](https://github.com/cobalt-kite-7q4m/china-freshwater-fish-downloads/releases/download/china-rivers-priority-2026-12-11/map-honghu-a26.zip) | [长江本土鱼 12 种，13 个模型（34.7 MiB）](https://github.com/cobalt-kite-7q4m/china-freshwater-fish-downloads/releases/download/yangtze-fish-atlas-ordinary-2026-12-11/yangtze-native.zip) |
+| **乌苏里江 A32** · 黑龙江水系 | [乌苏里江地图（9.9 MiB）](https://github.com/cobalt-kite-7q4m/china-freshwater-fish-downloads/releases/download/china-rivers-priority-2026-12-11/map-wusuli-a32.zip) | [乌苏里江普通鱼 8 种（22.1 MiB）](https://github.com/cobalt-kite-7q4m/china-freshwater-fish-downloads/releases/download/china-rivers-priority-2026-12-11/fish-wusuli-core.zip) |
+| **新疆阿勒泰 A34** · 额尔齐斯河与乌伦古河一带 | [阿勒泰地图（9.5 MiB）](https://github.com/cobalt-kite-7q4m/china-freshwater-fish-downloads/releases/download/china-freshwater-altay-lancang-2026-12-11/map-altay-a34.zip) | [阿勒泰普通鱼 8 种（22.1 MiB）](https://github.com/cobalt-kite-7q4m/china-freshwater-fish-downloads/releases/download/china-freshwater-altay-lancang-2026-12-11/fish-altay-core.zip) |
+| **云南澜沧江 A55** · 澜沧江水系 | [澜沧江地图（7.3 MiB）](https://github.com/cobalt-kite-7q4m/china-freshwater-fish-downloads/releases/download/china-freshwater-altay-lancang-2026-12-11/map-lancang-a55.zip) | [澜沧江鱼类参考 5 条（13.3 MiB）](https://github.com/cobalt-kite-7q4m/china-freshwater-fish-downloads/releases/download/china-freshwater-altay-lancang-2026-12-11/fish-lancang-reference.zip) |
+
+地图 ZIP 内是场景原包，完整运行还需要同版本的共享依赖。查看[中国淡水优先下载](中国淡水优先下载.md)及[阿勒泰、澜沧江分布说明](中国淡水补充下载.md)。
+
+## 潇水 A64 一图流
+
+潇水游戏配置有 **24 条记录**，包括 15 条普通鱼和 9 条称号鱼。图中画的是 **9 个现有模型**。翘嘴、岩原鲤和土鲶鱼等可在[潇水完整清单](潇水鱼类图鉴.md)查到缺件状态。
 
 [![潇水 A64 普通鱼一图流](xiaoshui-fish-atlas.jpg)](潇水鱼类图鉴.md)
 
-## 长江和其他中国淡水渔场
+## 长江鱼和称号
 
-| 场景 | 下载入口 |
-| --- | --- |
-| 长江流域 | [本土普通鱼与分布](长江鱼类图鉴.md) · [本土普通鱼 ZIP](https://github.com/cobalt-kite-7q4m/china-freshwater-fish-downloads/releases/download/yangtze-fish-atlas-ordinary-2026-12-11/yangtze-native.zip) |
-| 洪湖 A26 | [洪湖地图 ZIP](https://github.com/cobalt-kite-7q4m/china-freshwater-fish-downloads/releases/download/china-rivers-priority-2026-12-11/map-honghu-a26.zip) |
-| 乌苏里江 A32 | [乌苏里江地图 ZIP](https://github.com/cobalt-kite-7q4m/china-freshwater-fish-downloads/releases/download/china-rivers-priority-2026-12-11/map-wusuli-a32.zip) · [乌苏里江普通鱼 ZIP](https://github.com/cobalt-kite-7q4m/china-freshwater-fish-downloads/releases/download/china-rivers-priority-2026-12-11/fish-wusuli-core.zip) |
-| 新疆阿勒泰 A34 | [阿勒泰地图 ZIP](https://github.com/cobalt-kite-7q4m/china-freshwater-fish-downloads/releases/download/china-freshwater-altay-lancang-2026-12-11/map-altay-a34.zip) · [阿勒泰普通鱼 ZIP](https://github.com/cobalt-kite-7q4m/china-freshwater-fish-downloads/releases/download/china-freshwater-altay-lancang-2026-12-11/fish-altay-core.zip) |
-| 云南澜沧江 A55 | [澜沧江地图 ZIP](https://github.com/cobalt-kite-7q4m/china-freshwater-fish-downloads/releases/download/china-freshwater-altay-lancang-2026-12-11/map-lancang-a55.zip) · [澜沧江鱼类参考 ZIP](https://github.com/cobalt-kite-7q4m/china-freshwater-fish-downloads/releases/download/china-freshwater-altay-lancang-2026-12-11/fish-lancang-reference.zip) |
-
-更多用途、分布与校验值见[中国淡水优先下载](中国淡水优先下载.md)和[新疆阿勒泰、云南澜沧江分布说明](中国淡水补充下载.md)。鱼包下载后先解压，再在 Blender 中选 **文件 → 导入 → glTF 2.0** 打开 GLB。场景包完整运行还需要同版本共享依赖。
+[长江图鉴](长江鱼类图鉴.md)提供现有本土鱼和引入鱼的普通模型、分布与缺件清单。称号另下 [15 个本土鱼称号（42.3 MiB）](https://github.com/cobalt-kite-7q4m/china-freshwater-fish-downloads/releases/download/yangtze-fish-atlas-ordinary-2026-12-11/yangtze-variants.zip)。
