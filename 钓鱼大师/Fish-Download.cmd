@@ -38,7 +38,7 @@ map,fishing-36-public-2026-12-12,fishery-a58.zip,72054598,195ed34c248abe88fcc980
 map,fishing-36-public-2026-12-12,fishery-a59.zip,75176406,4b1c5b78816cdca8d9c3bb8db54131c49186a706133128d6a41e0f803162aa26
 map,fishing-36-public-2026-12-12,fishery-a61.zip,73944580,f79933c51068fccfd4bdce07d5a4bd79a0e825feeff1b234ea5b3470cefea6b7
 map,fishing-36-public-2026-12-12,fishery-a62.zip,76200432,eb7b21198f6e85d4609209d9188d59ed811ce36592f15bcd4c0b850f712bf5e5
-map,fishing-36-public-2026-12-12,fishery-a64.zip,46683575,209f58c7729443a259b4a403abbf5ca1649f8a639e8690a918d88f285dd4ddf5
+map,xiaoshui-a64-complete-275377,fishery-a64-24.zip,91148309,130c85092b9468561120e54215d140d006477e3f2ff29877a9ac9b224c1ac2ed
 map,fishing-36-public-2026-12-12,fishery-s01c01.zip,98997490,30e28abb65524917d3bd9a6fabc9c5adc3cdd1c357e56ed1df0294fd369de779
 map,fishing-36-public-2026-12-12,fishery-s01c02.zip,92912685,c8413ad0477e7e6bf7a87f5f7bdf9569aae23a75199a5e4238ba2c448da8fc04
 map,fishing-36-public-2026-12-12,fishery-s01c03.zip,95678521,17a3a995a51a5f0e5ef118f09bb721c1fb31a25eebe6e141c2bf486d5cf44e4a
@@ -261,7 +261,7 @@ try {
         $folder = '全量公开备份'
         if ($list.Count -ne 190) { throw '清单不完整，请重新下载工具。' }
     } else {
-        $list = @($manifest | Where-Object { $_.group -eq 'frame' -or ($mode -eq '1' -and $_.name -eq 'fishery-a64.zip') -or ($mode -eq '2' -and $_.group -eq 'map') })
+        $list = @($manifest | Where-Object { $_.group -eq 'frame' -or ($mode -eq '1' -and $_.name -eq 'fishery-a64-24.zip') -or ($mode -eq '2' -and $_.group -eq 'map') })
         $folder = '渔场和展示器'
     }
     $root = Join-Path $env:FISH_HOME $folder
