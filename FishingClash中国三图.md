@@ -6,9 +6,9 @@
 
 | 地图 | 鱼种 | GLB 文件 | 图标 | 下载 |
 | --- | --- | --- | --- | --- |
-| 长江 | 37 | 94 | 32 | [fc-china-yangtze.zip（53.3 MiB）](https://github.com/cobalt-kite-7q4m/china-freshwater-fish-downloads/releases/download/fc-china-3maps-2026-12-11/fc-china-yangtze.zip) |
-| 黄河 | 23 | 72 | 29 | [fc-china-yellowriver.zip（40.3 MiB）](https://github.com/cobalt-kite-7q4m/china-freshwater-fish-downloads/releases/download/fc-china-3maps-2026-12-11/fc-china-yellowriver.zip) |
-| 中国台湾 | 85 | 153 | 34 | [fc-china-taiwan.zip（103.4 MiB）](https://github.com/cobalt-kite-7q4m/china-freshwater-fish-downloads/releases/download/fc-china-3maps-2026-12-11/fc-china-taiwan.zip) |
+| 长江 | 37 | 94 | 32 | [fc-china-yangtze.zip（53.3 MiB）](https://github.com/cobalt-kite-7q4m/fish-model-library/releases/download/fc-china-3maps-2026-12-11/fc-china-yangtze.zip) |
+| 黄河 | 23 | 72 | 29 | [fc-china-yellowriver.zip（40.3 MiB）](https://github.com/cobalt-kite-7q4m/fish-model-library/releases/download/fc-china-3maps-2026-12-11/fc-china-yellowriver.zip) |
+| 中国台湾 | 85 | 153 | 34 | [fc-china-taiwan.zip（103.4 MiB）](https://github.com/cobalt-kite-7q4m/fish-model-library/releases/download/fc-china-3maps-2026-12-11/fc-china-taiwan.zip) |
 
 ## 包里有什么
 
@@ -20,7 +20,7 @@
 
 ## 名称更正
 
-游戏配置里的中文名是机器翻译，已统一标「（机翻）」；其中 3 条已核实到物种并给出更正名，完整对照见[名称更正与分类对照.csv](https://github.com/cobalt-kite-7q4m/china-freshwater-fish-downloads/blob/main/%E5%90%8D%E7%A7%B0%E6%9B%B4%E6%AD%A3%E4%B8%8E%E5%88%86%E7%B1%BB%E5%AF%B9%E7%85%A7.csv)：
+游戏配置里的中文名是机器翻译，已统一标「（机翻）」；其中 3 条已核实到物种并给出更正名，完整对照见[名称更正与分类对照.csv](https://github.com/cobalt-kite-7q4m/fish-model-library/blob/main/%E5%90%8D%E7%A7%B0%E6%9B%B4%E6%AD%A3%E4%B8%8E%E5%88%86%E7%B1%BB%E5%AF%B9%E7%85%A7.csv)：
 
 | 游戏机翻名 | 更正名 | 学名 | 科 |
 | --- | --- | --- | --- |

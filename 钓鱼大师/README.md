@@ -1,5 +1,7 @@
 # 钓鱼大师 · 鱼类展示与下载
 
+[返回鱼类模型库](../README.md) · [中国淡水鱼专题](../中国淡水鱼专题.md)
+
 | 河豚鼓起身体 | 鲨鱼跃起 | 剑鱼摆尾 |
 | :---: | :---: | :---: |
 | ![河豚](预览/puffer.gif) | ![鲨鱼](预览/shark.gif) | ![剑鱼](预览/swordfish.gif) |
@@ -10,9 +12,9 @@
 
 | 想看什么 | 点这里 | 包里有什么 |
 | --- | --- | --- |
-| 第一次体验三维展示 | [下载通用展示器](https://github.com/cobalt-kite-7q4m/china-freshwater-fish-downloads/releases/download/model-viewer-framework-2026-12-11/model-viewer-framework.zip) | 展示网页、启动器、静态样例 |
-| 从中国渔场开始 | [潇水 A64](https://github.com/cobalt-kite-7q4m/china-freshwater-fish-downloads/releases/download/fishing-36-public-2026-12-12/fishery-a64.zip) · [洪湖 A26](https://github.com/cobalt-kite-7q4m/china-freshwater-fish-downloads/releases/download/fishing-36-public-2026-12-12/fishery-a26.zip) | 潇水可看 9 个模型，另有 15 条配置缺模型 |
-| 看看其他水域 | [亚马逊河 A02](https://github.com/cobalt-kite-7q4m/china-freshwater-fish-downloads/releases/download/fishing-36-public-2026-12-12/fishery-a02.zip) · [大堡礁 A03](https://github.com/cobalt-kite-7q4m/china-freshwater-fish-downloads/releases/download/fishing-36-public-2026-12-12/fishery-a03.zip) | 每包 21 个模型 |
+| 第一次体验三维展示 | [下载通用展示器](https://github.com/cobalt-kite-7q4m/fish-model-library/releases/download/model-viewer-framework-2026-12-11/model-viewer-framework.zip) | 展示网页、启动器、静态样例 |
+| 从中国渔场开始 | [潇水 A64](https://github.com/cobalt-kite-7q4m/fish-model-library/releases/download/fishing-36-public-2026-12-12/fishery-a64.zip) · [洪湖 A26](https://github.com/cobalt-kite-7q4m/fish-model-library/releases/download/fishing-36-public-2026-12-12/fishery-a26.zip) | 潇水可看 9 个模型，另有 15 条配置缺模型 |
+| 看看其他水域 | [亚马逊河 A02](https://github.com/cobalt-kite-7q4m/fish-model-library/releases/download/fishing-36-public-2026-12-12/fishery-a02.zip) · [大堡礁 A03](https://github.com/cobalt-kite-7q4m/fish-model-library/releases/download/fishing-36-public-2026-12-12/fishery-a03.zip) | 每包 21 个模型 |
 | 自己挑鱼和渔场 | [全部 36 个渔场](按渔场下载.md) · [按鱼名或称号查找](按鱼名查找.md) · [逐鱼 CSV](渔场逐鱼清单.csv) | 893 条配置，878 条有模型，15 条缺模型 |
 | 保存全量备份 | [批量下载与恢复](全量备份.md) · [按文件找包](逐文件清单.csv) | 展示器、模型、贴图、原包、动作、说明和工具 |
 
@@ -22,4 +24,4 @@
 2. 在展示器文件夹里双击 **打开一键展示.bat**，浏览器会自动打开。先看到静态样例是正常的。
 3. 点 **选择文件夹**，选中解压后能看到 **fish-library.json** 的那一层。换渔场时，直接选另一个解压目录。
 
-模型按游戏配置归类，同一条鱼可能在多处出现。渔场包以鱼模型为主，另有 6 包带场景文件，详见[渔场表](按渔场下载.md)。想查现实鱼类的分布，回到[中国淡水鱼专题](../README.md)。
+模型按游戏配置归类，同一条鱼可能在多处出现。渔场包以鱼模型为主，另有 6 包带场景文件，详见[渔场表](按渔场下载.md)。想查现实鱼类的分布，回到[中国淡水鱼专题](../中国淡水鱼专题.md)。

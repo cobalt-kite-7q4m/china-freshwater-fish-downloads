@@ -6,10 +6,10 @@
 
 | 包 | 内容 | 体积 | 下载 |
 | --- | --- | --- | --- |
-| 模型上半 | GLB 前一半 + manifest | 372.9 MiB | [ft556-glb-part1.zip](https://github.com/cobalt-kite-7q4m/china-freshwater-fish-downloads/releases/download/ft556-library-2026-12-11/ft556-glb-part1.zip) |
-| 模型下半 | GLB 后一半 + manifest | 372.6 MiB | [ft556-glb-part2.zip](https://github.com/cobalt-kite-7q4m/china-freshwater-fish-downloads/releases/download/ft556-library-2026-12-11/ft556-glb-part2.zip) |
-| 侧视立绘 | 607 张 PNG | 243.5 MiB | [ft556-profiles.zip](https://github.com/cobalt-kite-7q4m/china-freshwater-fish-downloads/releases/download/ft556-library-2026-12-11/ft556-profiles.zip) |
-| 鱼卡数据 | 鱼卡 JSON（717 条） | 0.6 MiB | [ft556-fish-cards.zip](https://github.com/cobalt-kite-7q4m/china-freshwater-fish-downloads/releases/download/ft556-library-2026-12-11/ft556-fish-cards.zip) |
+| 模型上半 | GLB 前一半 + manifest | 372.9 MiB | [ft556-glb-part1.zip](https://github.com/cobalt-kite-7q4m/fish-model-library/releases/download/ft556-library-2026-12-11/ft556-glb-part1.zip) |
+| 模型下半 | GLB 后一半 + manifest | 372.6 MiB | [ft556-glb-part2.zip](https://github.com/cobalt-kite-7q4m/fish-model-library/releases/download/ft556-library-2026-12-11/ft556-glb-part2.zip) |
+| 侧视立绘 | 607 张 PNG | 243.5 MiB | [ft556-profiles.zip](https://github.com/cobalt-kite-7q4m/fish-model-library/releases/download/ft556-library-2026-12-11/ft556-profiles.zip) |
+| 鱼卡数据 | 鱼卡 JSON（717 条） | 0.6 MiB | [ft556-fish-cards.zip](https://github.com/cobalt-kite-7q4m/fish-model-library/releases/download/ft556-library-2026-12-11/ft556-fish-cards.zip) |
 
 两卷按体积均分，各自带完整 `manifest.json`；只下其中一卷也能单独使用。
 

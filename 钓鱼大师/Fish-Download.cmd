@@ -8,7 +8,7 @@ if /i not "%~1"=="--batch" pause
 exit /b %rc%
 # START HERE
 $ErrorActionPreference = 'Stop'
-$base = 'https://github.com/cobalt-kite-7q4m/china-freshwater-fish-downloads/releases/download/'
+$base = 'https://github.com/cobalt-kite-7q4m/fish-model-library/releases/download/'
 $manifest = @'
 group,tag,name,size,sha256
 frame,model-viewer-framework-2026-12-11,model-viewer-framework.zip,2513464,726eafb2c3eb4ab894d9746e0f34064337b1fec8fd07bf70b5272dcd2948b011

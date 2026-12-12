@@ -6,10 +6,10 @@
 
 | 地图 | 记录数 | 模型数 | 下载 |
 | --- | --- | --- | --- |
-| 长江 | 33 | 21 | [ace-china-yangtze-fish.zip（6.5 MiB）](https://github.com/cobalt-kite-7q4m/china-freshwater-fish-downloads/releases/download/ace-fishing-china-4maps-2026-12-11/ace-china-yangtze-fish.zip) |
-| 漓江 | 83 | 56 | [ace-china-lijiang-fish.zip（17.9 MiB）](https://github.com/cobalt-kite-7q4m/china-freshwater-fish-downloads/releases/download/ace-fishing-china-4maps-2026-12-11/ace-china-lijiang-fish.zip) |
-| 洞庭湖 | 77 | 50 | [ace-china-dongting-fish.zip（17.9 MiB）](https://github.com/cobalt-kite-7q4m/china-freshwater-fish-downloads/releases/download/ace-fishing-china-4maps-2026-12-11/ace-china-dongting-fish.zip) |
-| 张家界 | 89 | 50 | [ace-china-zhangjiajie-fish.zip（17.9 MiB）](https://github.com/cobalt-kite-7q4m/china-freshwater-fish-downloads/releases/download/ace-fishing-china-4maps-2026-12-11/ace-china-zhangjiajie-fish.zip) |
+| 长江 | 33 | 21 | [ace-china-yangtze-fish.zip（6.5 MiB）](https://github.com/cobalt-kite-7q4m/fish-model-library/releases/download/ace-fishing-china-4maps-2026-12-11/ace-china-yangtze-fish.zip) |
+| 漓江 | 83 | 56 | [ace-china-lijiang-fish.zip（17.9 MiB）](https://github.com/cobalt-kite-7q4m/fish-model-library/releases/download/ace-fishing-china-4maps-2026-12-11/ace-china-lijiang-fish.zip) |
+| 洞庭湖 | 77 | 50 | [ace-china-dongting-fish.zip（17.9 MiB）](https://github.com/cobalt-kite-7q4m/fish-model-library/releases/download/ace-fishing-china-4maps-2026-12-11/ace-china-dongting-fish.zip) |
+| 张家界 | 89 | 50 | [ace-china-zhangjiajie-fish.zip（17.9 MiB）](https://github.com/cobalt-kite-7q4m/fish-model-library/releases/download/ace-fishing-china-4maps-2026-12-11/ace-china-zhangjiajie-fish.zip) |
 
 四图合计 282 条记录、177 个模型文件（跨图共享鱼各包自带），去重后 99 个独立模型。
 
